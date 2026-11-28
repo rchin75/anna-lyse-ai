@@ -10,7 +10,7 @@
   },
   "private": true,
   "author": "Roy Chin",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
     "@playwright/test": "^1.63.0",

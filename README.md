@@ -2,6 +2,9 @@
 
 Personal assistant.
 
+## NOTE ##
+Anna-Lyse is an experimental proof of concept, published for educational and portfolio purposes, without any commitment to ongoing development or support.
+
 ## Setup ##
 The browse skills requires Playright to be installed.
 
