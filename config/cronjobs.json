@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "jobs": [
+    {
+      "name": "Say hello",
+      "enabled" : false,
+      "schedule": "* * * * *",
+      "prompt": "Hi there, how are you doing?"
+    },
+    {
+      "name": "Greetings",
+      "enabled" : true,
+      "schedule": "0 6 * * *",
+      "prompt": "Get the time and based on the answer say a nice greeting."
+    },
+    {
+      "name": "Dutch News",
+      "enabled" : true,
+      "schedule": "2 6 * * *",
+      "prompt": "Find todays latest Dutch news online."
+    },
+    {
+      "name": "Tech News",
+      "enabled" : true,
+      "schedule": "5 6 * * *",
+      "prompt": "Find todays latest Tech news online."
+    }
+  ]
+}

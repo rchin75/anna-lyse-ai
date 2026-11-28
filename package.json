@@ -1,0 +1,29 @@
+{
+  "name": "anna-lyse-ai-2",
+  "version": "0.0.8",
+  "description": "Anna-Lyse AI Assistant",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "anna-lyse": "node --no-warnings index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "author": "Roy Chin",
+  "license": "ISC",
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "@playwright/test": "^1.63.0",
+    "@xmpp/client": "^0.14.0",
+    "axios": "^1.13.6",
+    "better-sqlite3": "^12.8.0",
+    "blessed": "^0.1.81",
+    "chrono-node": "^2.9.0",
+    "dotenv": "^17.3.1",
+    "jsdom": "^28.1.0",
+    "mathjs": "^15.1.1",
+    "node-cron": "^4.2.1",
+    "ollama": "^0.6.3",
+    "yaml": "^2.8.3"
+  }
+}

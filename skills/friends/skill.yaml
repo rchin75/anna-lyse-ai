@@ -1,0 +1,23 @@
+actions:
+  - name: "ReadFriends"
+    type: ReadTextFileAction
+    attributes:
+      subFolder: "config"
+    args:
+      filename: "friends.md"
+  - name: "PromptBuilder"
+    type: PromptBuilderAction
+    attributes:
+      template: |
+        Answer this prompt:
+        {{prompt}}
+
+        Using this information:
+        {{context}}
+    args:
+      prompt: "{{prompt}}"
+      context: "{_}"
+  - name: "AskOllama"
+    type: AskOllamaAction
+    args:
+      prompt: "{_}"

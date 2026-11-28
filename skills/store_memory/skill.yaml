@@ -1,0 +1,11 @@
+actions:
+  - name: "StoreMemory"
+    type: StoreMemoryAction
+    args:
+      memory_type: "{{memory_type}}"
+      title: "{{title}}"
+      content: "{{content}}"
+      due_date_raw: "{{due_date_raw}}"
+      start_date_raw: "{{start_date_raw}}"
+      end_date_raw: "{{end_date_raw}}"
+

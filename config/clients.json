@@ -1,0 +1,7 @@
+[
+  {
+    "name": "XMPP Server",
+    "path": "./clients/xmppClient.js",
+    "enabled": true
+  }
+]

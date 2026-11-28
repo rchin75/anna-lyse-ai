@@ -1,0 +1,8 @@
+actions:
+  - name: "RetrieveMemory"
+    type: RetrieveMemoryAction
+    args:
+      memory_type: "{{memory_type}}"
+      query: "{{query}}"
+
+
