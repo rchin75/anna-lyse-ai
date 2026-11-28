@@ -5,6 +5,10 @@ Personal assistant.
 ## NOTE ##
 Anna-Lyse is an experimental proof of concept, published for educational and portfolio purposes, without any commitment to ongoing development or support.
 
+This project is provided “as is,” without warranty of any kind. Use it at your own risk. It has not been security-hardened or audited, and no guarantee is made that it is secure or suitable for any particular purpose. Review and test it before using it, especially in production or security-sensitive environments.
+
+The project is licensed under the MIT License; see [`LICENSE`](LICENSE) for its full terms.
+
 ## Setup ##
 The browse skills requires Playright to be installed.
 
